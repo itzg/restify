@@ -1,11 +1,11 @@
 module github.com/itzg/restify
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/alecthomas/kingpin/v2 v2.4.0
 	github.com/yhat/scrape v0.0.0-20161128144610-24b7890b0945
-	golang.org/x/net v0.63.0
+	golang.org/x/net v0.64.0
 )
 
 require (
